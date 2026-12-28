@@ -15,6 +15,6 @@ Log out and in again to start it. Delete the two installed files to remove it.
 
 It only changes camera `13d3:56eb` and was tested on macOS 13.7.8.
 
-## License
+## License and disclaimer
 
-[GNU GPL v3](LICENSE)
+[GNU GPL v3](LICENSE), without any warranty. You use it at your own risk. This is an independent project, which ASUS and Apple did not make or approve.
