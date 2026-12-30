@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Kevin Lee. Licensed under the GNU GPL v3. See LICENSE.
+
 // Set the front camera for a face in front of a bright background. launchd runs this once each time the camera appears.
 // The camera keeps these values until it loses power. Build with
 //   clang -Wall -Werror -framework IOKit -framework CoreFoundation camera_light.c -o camera-light
